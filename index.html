@@ -1066,10 +1066,35 @@ a:focus-visible, button:focus-visible {
   color: #888;
   letter-spacing: 1px;
 }
+
 </style>
 
 
 <style>.achievement-card .ach-image-wrapper{height:auto !important;max-height:none !important;}.achievement-card .ach-image{height:auto !important;max-height:340px !important;width:100%;object-fit:contain !important;background:#0a0f1a;}</style>
+<style id="print-fix">
+@media print {
+  *, *::before, *::after {
+    color:#111 !important; -webkit-text-fill-color:#111 !important;
+    background:transparent !important; text-shadow:none !important;
+    box-shadow:none !important; animation:none !important;
+    transition:none !important; filter:none !important;
+    backdrop-filter:none !important;
+  }
+  html, body { background:#fff !important; height:auto !important; overflow:visible !important; }
+  .hero, .hero *, .section, .section *, .animate-on-scroll {
+    opacity:1 !important; visibility:visible !important;
+  }
+  .animate-on-scroll { transform:none !important; }
+  nav, canvas { display:none !important; }
+  .hero, .section { min-height:0 !important; padding:12px !important; }
+  .achievements-grid { display:block !important; }
+  .achievement-card { break-inside:avoid; border:1px solid #ccc !important; margin-bottom:12px !important; }
+  .achievement-card .ach-image {
+    height:auto !important; max-height:220px !important;
+    width:100% !important; object-fit:contain !important;
+  }
+}
+</style>
 </head>
 <body>
 
